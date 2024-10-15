@@ -1,1 +1,0 @@
-![barbeiro](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbarberdayacademy.com%2F5-dicas-de-fidelizacao-de-clientes-para-sua-barbearia%2F&psig=AOvVaw0gj56m3KDAb1UiySlWa9tR&ust=1729122042232000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPCltNrHkYkDFQAAAAAdAAAAABAE)

@@ -15,7 +15,7 @@ O uso de um sistema web pode facilitar o processo de agendamento para clientes e
 O sistema de agendamento de barbearia permitirá que os **clientes**:
 
 - Realizem agendamentos online de cortes de cabelo e outros serviços oferecidos pela barbearia.
-- Escolham o serviço desejado (ex: corte, barba, pacotes e etc).
+- Escolham o serviço desejado (ex: corte, barba, pacotes e etc) e o barbeiro.
 - Marquem um dia e horário disponíveis na agenda do barbeiro.
 - Visualizem a confirmação (ou cancelamento) de sua agenda vindo do barbeiro.
 

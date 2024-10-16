@@ -17,11 +17,12 @@ O sistema de agendamento de barbearia permitirá que os **clientes**:
 - Realizem agendamentos online de cortes de cabelo e outros serviços oferecidos pela barbearia.
 - Escolham o serviço desejado (ex: corte, barba, pacotes e etc) e o barbeiro.
 - Marquem um dia e horário disponíveis na agenda do barbeiro.
-- Visualizem a confirmação (ou cancelamento) de sua agenda vindo do barbeiro.
+- Visualizem o cancelamento de sua agenda vindo do barbeiro.
 
 Já a visão do **barbeiro** incluirá:
 
-- A confirmação ou cancelamento de agendamentos.
+- O cancelamento de agendamentos.
+- Manipule sua própria agenda.
 - Visualização dos lucros diários com base nos serviços realizados.
 
 Essa solução visa automatizar o processo de agendamento, otimizando o tempo dos clientes e dos barbeiros, garantindo uma gestão mais eficiente da agenda e do controle financeiro.
@@ -40,7 +41,7 @@ Essa solução visa automatizar o processo de agendamento, otimizando o tempo do
 - Acompanhamento do fluxo financeiro diário com base nos serviços realizados.
 - Redução de falhas e confusões no gerenciamento de horários.
 
-O impacto esperado é uma melhoria significativa na experiência dos clientes e barbeiros, com um fluxo de trabalho mais organizado e eficiente, além de um aumento potencial na satisfação dos clientes e no lucro.
+O impacto esperado é uma melhoria significativa no tempo gasto pelos clientes e pelo barbeiro para realizar os serviços, focando da experiência de ambos, com um fluxo de trabalho mais organizado e eficiente, além de um aumento potencial na satisfação dos clientes e no lucro.
 
 ---
 
@@ -51,7 +52,7 @@ O impacto esperado é uma melhoria significativa na experiência dos clientes e 
 - **Backend:** PHP utilizando um framework próprio desenvolvido para a criação da estrutura MVC e controle das funcionalidades do sistema.
 
 **Banco de Dados:**  
-- MySQL para armazenar informações sobre agendamentos, clientes e barbeiros.
+- MySQL para armazenar informações sobre agendamentos, clientes, serviços e barbeiros.
 
 **Outras Tecnologias:**  
 - Docker para a criação de um ambiente de desenvolvimento e produção consistente.

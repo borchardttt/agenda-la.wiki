@@ -1,5 +1,7 @@
 # Agenda-Lá
 # Link do vídeo de apresentação: [Apresentação](https://www.youtube.com/watch?v=pJiJ9Be9N7M)
+# Link do vídeo de diagrama: [Apresentação](https://youtu.be/YgQY2j_VCxs)
+
 ## Tema do Sistema
 
 **Problema Identificado:**  

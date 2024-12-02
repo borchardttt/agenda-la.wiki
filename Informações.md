@@ -1,6 +1,7 @@
 # Agenda-Lá
 # Link do vídeo de apresentação: [Apresentação](https://www.youtube.com/watch?v=pJiJ9Be9N7M)
 # Link do vídeo de diagrama: [Apresentação](https://youtu.be/YgQY2j_VCxs)
+# Link do vídeo de Autenticação: [Apresentação](https://www.youtube.com/watch?v=58lpcOV6Z98)
 
 ## Tema do Sistema
 

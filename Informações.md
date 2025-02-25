@@ -1,12 +1,14 @@
 # Agenda-Lá
-# Link do vídeo de apresentação: [Apresentação](https://www.youtube.com/watch?v=pJiJ9Be9N7M)
-# Link do vídeo de diagrama: [Apresentação](https://youtu.be/YgQY2j_VCxs)
-# Link do vídeo de Autenticação: [Apresentação](https://www.youtube.com/watch?v=58lpcOV6Z98)
-# Link do vídeo entrega 4.2: [Apresentação](https://www.youtube.com/watch?v=FXr8hyWgsjU)
-# Link do vídeo entrega 4.3: [Apresentação](https://www.youtube.com/watch?v=R7RD8rsWF7c)
-# Link do vídeo entrega 4.4: [Apresentação](https://www.youtube.com/watch?v=WFnfiMSwbUU)
-# Link do vídeo entrega 4.5: [Apresentação](https://www.youtube.com/watch?v=DcSDgXnuZV0)
-# Link do vídeo entrega 4.6: [Apresentação](https://www.youtube.com/watch?v=tlDjXUNmnyI)
+
+## Links de entregas
+- Link do vídeo de apresentação: [Apresentação](https://www.youtube.com/watch?v=pJiJ9Be9N7M)
+- Link do vídeo de diagrama: [Apresentação](https://youtu.be/YgQY2j_VCxs)
+- Link do vídeo entrega 4.2: [Apresentação](https://www.youtube.com/watch?v=FXr8hyWgsjU)
+- Link do vídeo entrega 4.3: [Apresentação](https://www.youtube.com/watch?v=R7RD8rsWF7c)
+- Link do vídeo entrega 4.4: [Apresentação](https://www.youtube.com/watch?v=h6r0bmBYXJo&feature=youtu.be)
+- Link do vídeo entrega 4.5: [Apresentação](https://www.youtube.com/watch?v=DcSDgXnuZV0)
+- Link do vídeo entrega 4.6: [Apresentação](https://www.youtube.com/watch?v=gd_y8hiCzd4)
+---
 
 ## Tema do Sistema
 

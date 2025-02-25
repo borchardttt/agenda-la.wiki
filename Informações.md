@@ -59,7 +59,7 @@ O impacto esperado é uma melhoria significativa no tempo gasto pelos clientes e
 
 **Linguagens de Programação:**  
 - **Frontend:** JavaScript com HTML e CSS para a interface do usuário, garantindo uma experiência fluida e responsiva.
-- **Backend:** PHP utilizando um framework próprio desenvolvido para a criação da estrutura MVC e controle das funcionalidades do sistema.
+- **Backend:** PHP utilizando um framework próprio desenvolvido para a criação da estrutura MVC e controle das funcionalidades do sistema e PHPUnit para testes unitários.
 
 **Banco de Dados:**  
 - MySQL para armazenar informações sobre agendamentos, clientes, serviços e barbeiros.

@@ -3,6 +3,7 @@
 ## Links de entregas
 - Link do vídeo de apresentação: [Apresentação](https://www.youtube.com/watch?v=pJiJ9Be9N7M)
 - Link do vídeo de diagrama: [Apresentação](https://youtu.be/YgQY2j_VCxs)
+- Link do vídeo de autenticação: [Apresentação](https://www.youtube.com/watch?v=1k2dCytCOL0)
 - Link do vídeo entrega 4.2: [Apresentação](https://www.youtube.com/watch?v=FXr8hyWgsjU)
 - Link do vídeo entrega 4.3: [Apresentação](https://www.youtube.com/watch?v=R7RD8rsWF7c)
 - Link do vídeo entrega 4.4: [Apresentação](https://www.youtube.com/watch?v=h6r0bmBYXJo&feature=youtu.be)
